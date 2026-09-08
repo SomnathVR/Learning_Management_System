@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance with a base URL
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000', // Default FastAPI port
+  baseURL: 'http://15.207.117.55:8000', // Default FastAPI port
 });
 
 // Add a request interceptor to attach the JWT token to every request
