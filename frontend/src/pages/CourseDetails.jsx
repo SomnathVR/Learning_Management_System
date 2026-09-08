@@ -52,7 +52,7 @@ function CourseDetails() {
               <video 
                 controls 
                 className="w-full max-h-[500px]"
-                src={`http://localhost:8000/${course.video_path}`}
+                src={`http://15.207.117.55:8000/${course.video_path}`}
               >
                 Your browser does not support the video tag.
               </video>
@@ -66,7 +66,7 @@ function CourseDetails() {
         <div className="flex flex-col md:flex-row gap-4 mt-6">
           {course.pdf_path ? (
             <a 
-              href={`http://localhost:8000/${course.pdf_path}`} 
+              href={`http://15.207.117.55:8000/${course.pdf_path}`}
               target="_blank" 
               rel="noreferrer"
               className="flex-1 flex items-center justify-center gap-2 bg-red-50 text-red-700 border border-red-200 py-3 rounded-lg hover:bg-red-100 transition-colors font-medium"
@@ -80,7 +80,7 @@ function CourseDetails() {
 
           {course.ppt_path ? (
             <a 
-              href={`http://localhost:8000/${course.ppt_path}`} 
+              href={`http://15.207.117.55:8000/${course.ppt_path}`}
               target="_blank" 
               rel="noreferrer"
               className="flex-1 flex items-center justify-center gap-2 bg-orange-50 text-orange-700 border border-orange-200 py-3 rounded-lg hover:bg-orange-100 transition-colors font-medium"
